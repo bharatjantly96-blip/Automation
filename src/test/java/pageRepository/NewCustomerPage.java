@@ -48,8 +48,14 @@ WebDriver driver;
 	@FindBy(xpath="//input[@name='emailid']")
 	WebElement Email;
 	
+	@FindBy(xpath="//input[@name='password']")
+	WebElement Password;
+	
 	@FindBy(xpath="//input[@name='sub']")
 	WebElement Submit;
+	
+	@FindBy(xpath=("//table[@id='customer']/descendant::tr[4]/child::td[2]"))
+	WebElement Cust_ID;
 	
 	public void clickOnNewCustLink()
 	{
@@ -101,9 +107,20 @@ WebDriver driver;
     	Email.sendKeys(email);
     }
     
+    public void enterPassword(String password)
+    {
+    	Password.sendKeys(password);
+    }
+    
+    
     public void clickSubmit()
     {
     	Submit.click();
+    }
+    
+    public String getCust_id()
+    {
+    	return Cust_ID.getText();
     }
     
     

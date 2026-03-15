@@ -19,10 +19,11 @@ Feature: Create of new customer
     And user enters pin as "<pin>"
     And user enters phone number as "<phone>"
     And user enters email as "<email>"
+    And user enters password as "<password>"
     When user clicks on the submit button
     Then user a new customer is created
     And user captures the cust_id
 
     Examples: 
-      | cust_name | dob        | address | city      | state     | pin    | phone      | email          |
-      | Sam       | 05-12-1997 | MG Road | Bangalore | Karnataka | 560016 | 8073055933 | test@gmail.com |
+      | cust_name | dob        | address | city      | state     | pin    | phone      | email              | password |
+      | Sam       | 05-12-1997 | MG Road | Bangalore | Karnataka | 560016 | 8073055933 | teusitui@gmail.com |  1234545 |

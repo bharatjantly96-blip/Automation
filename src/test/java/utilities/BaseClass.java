@@ -1,6 +1,7 @@
 package utilities;
 
 import java.io.IOException;
+import java.util.UUID;
 
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
@@ -64,5 +65,11 @@ public class BaseClass {
 	{
 		return driver.getCurrentUrl();
 	}
+	
+	public static String generateRandomEmail() {
+        String email =  "user" + UUID.randomUUID().toString().substring(0,5) + "@gmail.com";
+        return email;
+    }
+
 
 }
